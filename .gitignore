@@ -1,0 +1,7 @@
+build/
+*.vvp
+*.vcd
+*.wlf
+transcript
+work/
+obj_dir/
